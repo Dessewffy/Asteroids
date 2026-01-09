@@ -10,3 +10,6 @@ wheels/
 .venv
 
 game_state.jsonl
+
+# Logs
+game_events.jsonl
